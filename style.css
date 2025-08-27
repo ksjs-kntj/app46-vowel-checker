@@ -1,0 +1,46 @@
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  text-align: center;
+  margin: 40px;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+input {
+  padding: 6px 8px;
+  min-width: 280px;
+  margin-right: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+#status {
+  margin-top: 16px;
+  font-weight: bold;
+  min-height: 1.5em;
+  padding: 4px;
+  background-color: #f9dede; /* 薄い赤背景で存在を見せる */
+  border: 1px solid #f5c6cb; /* 枠線でエリアを明示 */
+  border-radius: 4px;
+  color: #d9534f; /* テキストは赤系 */
+}
+
+#result {
+  margin-top: 6px;
+  font-size: 18px;
+  min-height: 1.5em;
+  padding: 4px;
+  background-color: #e6f5fb; /* 薄い青背景で存在を見せる */
+  border: 1px solid #bee5eb; /* 枠線でエリアを明示 */
+  border-radius: 4px;
+  color: #5bc0de; /* テキストは青系 */
+}
